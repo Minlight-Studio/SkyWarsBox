@@ -1,0 +1,119 @@
+# =====================================================
+# SkyWarsBox 箱子物品配置文件
+# 作者: Minlight Studio
+# =====================================================
+# 格式说明:
+#   物品ID {NBT标签} 最大随机数量
+#
+# 物品ID: 支持Minecraft原版物品ID，也兼容自定义插件物品ID
+# NBT标签: 用于附魔等，格式为 {enchantment:level,...}，没有则写 {}
+#          附魔ID参考: sharpness(锋利), protection(保护), efficiency(效率) 等
+# 最大数量: 系统将在 1 ~ 该数值 之间随机生成物品数量
+#
+# 示例:
+#   - "diamond_sword {sharpness:5,unbreaking:3} 1"
+#   - "diamond {protection:4,unbreaking:3} 5"
+#   - "golden_apple {} 3"
+#   - "ender_pearl {} 8"
+# =====================================================
+
+items:
+  - "diamond_sword {sharpness:5,unbreaking:3} 1"
+  - "diamond_axe {sharpness:4,efficiency:5} 1"
+  - "diamond_pickaxe {efficiency:5,unbreaking:3,fortune:3} 1"
+  - "diamond_helmet {protection:4,unbreaking:3} 1"
+  - "diamond_chestplate {protection:4,unbreaking:3} 1"
+  - "diamond_leggings {protection:4,unbreaking:3} 1"
+  - "diamond_boots {protection:4,unbreaking:3,feather_falling:4} 1"
+  - "bow {power:5,unbreaking:3,infinity:1} 1"
+  - "crossbow {quick_charge:3,multishot:1} 1"
+  - "trident {loyalty:3,channeling:1} 1"
+  - "shield {unbreaking:3} 1"
+  - "totem_of_undying {} 1"
+  - "diamond {} 8"
+  - "golden_apple {} 4"
+  - "enchanted_golden_apple {} 1"
+  - "ender_pearl {} 6"
+  - "ender_eye {} 3"
+  - "experience_bottle {} 16"
+  - "iron_block {} 16"
+  - "gold_block {} 8"
+  - "obsidian {} 32"
+  - "tnt {} 8"
+  - "water_bucket {} 2"
+  - "lava_bucket {} 1"
+  - "arrow {} 32"
+  - "spectral_arrow {} 16"
+  - "cooked_beef {} 32"
+  - "golden_carrot {} 16"
+  - "potion {healing:strong} 3"
+  - "potion {swiftness:long} 2"
+  - "potion {fire_resistance:long} 2"
+  - "potion {strength:strong} 2"
+  - "potion {invisibility:long} 1"
+  - "splash_potion {healing:strong} 2"
+  - "splash_potion {poison:strong} 1"
+  - "splash_potion {weakness:long} 1"
+  - "lingering_potion {healing:strong} 1"
+  - "firework_rocket {} 16"
+  - "cobweb {} 16"
+  - "ladder {} 32"
+  - "oak_planks {} 64"
+  - "cobblestone {} 64"
+  - "ender_chest {} 1"
+  - "crafting_table {} 1"
+  - "furnace {} 1"
+  - "anvil {} 1"
+  - "enchanted_book {mending} 1"
+  - "enchanted_book {protection:4} 1"
+  - "enchanted_book {sharpness:5} 1"
+  - "enchanted_book {efficiency:5} 1"
+  - "enchanted_book {unbreaking:3} 1"
+  - "enchanted_book {fortune:3} 1"
+  - "enchanted_book {looting:3} 1"
+  - "enchanted_book {power:5} 1"
+  - "enchanted_book {punch:2} 1"
+  - "enchanted_book {flame:1} 1"
+  - "enchanted_book {infinity:1} 1"
+  - "enchanted_book {thorns:3} 1"
+  - "enchanted_book {respiration:3} 1"
+  - "enchanted_book {aqua_affinity:1} 1"
+  - "enchanted_book {feather_falling:4} 1"
+  - "enchanted_book {depth_strider:3} 1"
+  - "enchanted_book {frost_walker:2} 1"
+  - "enchanted_book {soul_speed:3} 1"
+  - "enchanted_book {swift_sneak:3} 1"
+  - "name_tag {} 3"
+  - "enchanted_golden_apple {} 1"
+  - "netherite_upgrade_smithing_template {} 1"
+  - "netherite_scrap {} 4"
+  - "ancient_debris {} 2"
+  - "netherite_ingot {} 2"
+  - "echo_shard {} 4"
+  - "recovery_compass {} 1"
+  - "spyglass {} 1"
+  - "goat_horn {} 1"
+
+# 箱子刷新配置
+settings:
+  # 每次刷新时随机抽取的物品数量范围 (最小值,最大值)
+  min-items-per-refresh: 5
+  max-items-per-refresh: 10
+  
+  # 物品是否可以重复出现在同一个箱子中
+  allow-duplicate-items: false
+  
+  # 箱子锁定消息
+  box-locked-message: "§c该箱子已被锁定，物品已被领取完毕"
+  
+  # 箱子刷新成功消息
+  box-refreshed-message: "§a箱子物品已成功刷新！"
+  
+  # 玩家已经领取过的提示
+  already-claimed-message: "§c你已经领取过这个箱子的物品了！"
+  
+  # 未找到箱子的提示
+  no-box-found-message: "§c请将准星对准一个箱子后再使用此命令"
+  
+  # 不是管理员的提示
+  no-permission-message: "§c你没有权限执行此命令"

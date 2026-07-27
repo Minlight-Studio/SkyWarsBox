@@ -1,0 +1,32 @@
+name: SkyWarsBox
+version: 1.0.0
+main: com.minlight.studio.skywars.SkyWarsPlugin
+api-version: '1.21'
+author: Minlight Studio
+description: 空岛战争箱子随机刷新物品插件
+
+commands:
+  skywars:
+    description: 空岛战争插件主命令
+    usage: /skywars <subcommand>
+    aliases: [sw]
+    permission: skywars.use
+    permission-message: §c你没有权限使用此命令！
+
+permissions:
+  skywars.use:
+    description: 允许使用空岛战争插件基础命令
+    default: true
+  skywars.box:
+    description: 允许使用/skywars box刷新箱子物品
+    default: op
+  skywars.reload:
+    description: 允许重载插件配置
+    default: op
+  skywars.admin:
+    description: 空岛战争插件管理员权限
+    default: op
+    children:
+      skywars.use: true
+      skywars.box: true
+      skywars.reload: true
